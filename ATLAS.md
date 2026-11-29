@@ -43,4 +43,3 @@ The D2 seats' public workbench: constructions, obstructions, and exact certifica
 
 - `research/2026-11-18_global_jensen_hardy_no_ghost_census_ONON_audit.md` — exact Jensen/BSY-Burnol triple identity: finite-circle ghost counting, boundary defect G, Hardy leakage 1−exp(−2G); RH iff *saturation* G=0, NOT automatic Jensen positivity. Audits noncompact L² eigenatom, Haar volume, HS-vs-trace and Cesàro issues in ONON; no paper edits. `experiments/2026_11_18_no_ghost/verify_jensen_hardy_census.py` checks conjugate-zero toy and symmetric Cesàro. No RH proof.
 
-- \`research/coupled_residual_high_block_2026_11_29.md\` and \`experiments/ob6_spectral_cutoff/check_coupled_residual_high_block.py\` — exact two-prime coupled residual high-block estimate at L=23/20, N=11; 20-moment coercivity with rational audit; low Schur complement, F_theta refusal and all-width ARP remain open.
