@@ -221,10 +221,13 @@ G_{1/4}=\begin{pmatrix}
 \]
 Its eigenvalues are
 \[
-1\pm0.9\cosh(1/2)
-=2.0148633686857427\ldots,\quad
--0.0148633686857427\ldots.
+1\pm0.9\cosh(1/2).
 \]
+The exact Taylor lower bound \(\cosh(1/2)>1+1/8+1/384=433/384\) gives
+\[
+\boxed{\lambda_{\min}=1-0.9\cosh(1/2)<-19/1280<0.}
+\]
+Numerically the eigenvalues are \(2.0148633686857427\ldots\) and \(-0.0148633686857427\ldots\).
 This is the exact step where a proposed positive-Gram transfer fails: \(W_\theta(f)=W_\zeta(M_+f,M_-f)\) is a mixed cross-pairing, not \(W_\zeta(g,g)\). The 20-dimensional Schur test must independently reject the completed \(F_{1/4}\) control. No such shifted Schur computation is claimed here.
 
 ## 7. Numerical audit of the discarded separate-tail budget
