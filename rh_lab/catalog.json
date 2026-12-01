@@ -563,6 +563,27 @@
       ],
       "timeout_s": 30,
       "default_run": true
+    },
+    {
+      "id": "full_residual_schur_identity",
+      "path": "experiments/abel_prime_common_map/verify_full_residual_schur_identity.py",
+      "method": "exact_rational",
+      "evidence": "paper_proved",
+      "claim": "Exact finite-dimensional rational regression verifies the full-residual Schur expansion, Galerkin cancellation of mixed terms, and residual penalty from D^{-1} <= delta^{-1} I.",
+      "assumptions": [
+        "The script's positive diagonal high block and exact rational Galerkin solve are the stated test instance.",
+        "The general Hilbert-space statement follows from the operator expansion and inverse-order bound, not from finite computation."
+      ],
+      "falsifiers": [
+        "Recompute every matrix product using an independent exact-rational implementation.",
+        "Remove Galerkin orthogonality and verify that the mixed terms in the general expansion are nonzero for the supplied adversarial trial map."
+      ],
+      "limitations": [
+        "Finite-dimensional algebra test only; it does not enclose the actual Weil source operator or its infinite residual.",
+        "It proves no fixed-width ARP positivity, all-width contractivity, or RH statement."
+      ],
+      "timeout_s": 10,
+      "default_run": true
     }
   ]
 }
